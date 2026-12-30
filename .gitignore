@@ -1,0 +1,57 @@
+# Local reproduction, virtual environments and caches
+/work/
+/data/
+/raw/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Local credentials and personal working documents
+.env*
+*.pem
+*.key
+*.docx
+*.pptx
+*.pdf
+*.xlsx
+*.zip
+*.gz
+*.tmp
+*.parquet
+*.sqlite*
+*.ipynb
+LLM_log*
+!/LLM_log_VKR_v5.txt
+mumford1_*.txt
+# Never stage generated paths or source edge lists by default.
+starts.json
+pairs.csv
+internal.csv
+Apr[0-9]*
+GT[0-9]*
+day15.*
+*.viajes.*
+# Only the fixed reference tables are versioned.
+*.csv
+*.json
+!/src/santiago/links.json
+!/results/mumford/plans.csv
+!/results/mumford/pairs_metrics.csv
+!/results/mumford/check.csv
+!/results/mumford/singles.csv
+!/results/mumford/internal_metrics.csv
+!/results/mumford/selection.csv
+!/results/santiago/santiago.csv
+!/results/santiago/repeat.json
+!/results/santiago/daily_counts.json
+!/results/santiago/daily_repeat.csv
+!/results/santiago/hours.csv

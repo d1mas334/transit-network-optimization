@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+/results/**/*.csv -text
+/results/**/*.json -text
+/src/santiago/links.json -text
